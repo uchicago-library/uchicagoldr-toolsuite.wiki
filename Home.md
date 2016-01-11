@@ -18,7 +18,8 @@ Name|Type|
 items|list| 
 
 ## Methods:
-Name|Input|Output
+Name|Input|Output|
+----|-----|------|
 add_item|Item|None|
 remove_item|Item|None|
 get_item_by_index|integer|Item|
