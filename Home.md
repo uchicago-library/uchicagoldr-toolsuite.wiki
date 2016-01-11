@@ -10,13 +10,27 @@
   
 # Batch
 ## Attributes:
-Name|Type|Definition
----|---|---|
-testname|testtype|testdef 
+
+Name|Type|
+
+
+---|---|
+items|list| 
+
 ## Methods:
 Name|Input|Output
----|---|---|
-testname|testinput|testoutput 
+add_item|Item|None|
+remove_item|Item|None|
+get_item_by_index|integer|Item|
+get_item|Item|Item|
+remove_item|Item|None|
+pop_item|Item|None|
+set_items|list|None
+set_items_gen|generator|None|
+set_items_iter|Iterator|None|
+get_items|None|list|
+
+
 # Directory
 ## Attributes:
 Name|Type|Definition
