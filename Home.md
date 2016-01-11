@@ -1,4 +1,4 @@
-#List of classes and their attributes and methods
+# List of classes and their attributes and methods
 * [Batch](#batch)
   * [Directory](#directory)
     * [StagingDirectory](#stagingdirectory)
