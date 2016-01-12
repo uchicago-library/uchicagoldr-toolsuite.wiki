@@ -30,20 +30,20 @@ superclass: Batch
 | items | list |             |
 |-------+------+-------------|
 *** methods
-| name                 | private | parameters | output             |
-|----------------------+---------+------------+--------------------|
-| add_item             | public  | Item       | (Boolean,Exception |
-| get_item_by_index    | public  | int        | Item               |
-| get_item             | public  | Item       | Item               |
-| remove_item_by_index | public  | int        | Item               |
-| pop_item_by_index    | public  | int        | Item               |
-| remove_item          | public  | Item       | none               |
-| pop_items            | public  | list       | none               |
-| set_items            | public  | list       | none               |
-| set_items_gen        | public  | generator  | none               |
-| set_items_iter       | public  | iterator   | none               |
-| get_items            | public  | none       | Item               |
-|----------------------+---------+------------+--------------------|
+| name                 | private | parameters | output              |
+|----------------------+---------+------------+---------------------|
+| add_item             | public  | Item       | (Boolean,Exception) |
+| get_item_by_index    | public  | int        | Item                |
+| get_item             | public  | Item       | Item                |
+| remove_item_by_index | public  | int        | Item                |
+| pop_item_by_index    | public  | int        | Item                |
+| remove_item          | public  | Item       | none                |
+| pop_items            | public  | list       | none                |
+| set_items            | public  | list       | none                |
+| set_items_gen        | public  | generator  | none                |
+| set_items_iter       | public  | iterator   | none                |
+| get_items            | public  | none       | Item                |
+|----------------------+---------+------------+---------------------|
 ** Directory
 superclass: Batch
 *** attributes
