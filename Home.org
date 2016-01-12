@@ -1,6 +1,7 @@
 
 * Container classes
 ** AccessionDirectory
+superclass: Batch
 *** attributes
 | name      | type | description |
 |-----------+------+-------------|
@@ -44,6 +45,7 @@
 | get_items            | public  | none       | Item               |
 |----------------------+---------+------------+--------------------|
 ** Directory
+superclass: Batch
 *** attributes
 | name           | type | description |
 |----------------+------+-------------|
@@ -80,6 +82,7 @@
 | add_item | public  | Item       | boolean |
 |----------+---------+------------+---------|
 ** StagingDirectory
+superclass: Batch
 *** attributes
 | name           | type    | description |
 |----------------+---------+-------------|
@@ -113,6 +116,7 @@
 |---------------------------+---------+--------------------------------------------------------------------+-------------------------------|
 * Node classes
 ** AccessionItem
+superclass: Item
 *** attributes
 | name               | type | description |
 |--------------------+------+-------------|
@@ -179,6 +183,7 @@
 | find_matching_object_pattern          |         | str                | namedtuple with attributes status,data |
 |---------------------------------------+---------+--------------------+----------------------------------------|
 ** MoveableItem
+superclass: Item
 *** attributes
 | name             | type | description |
 |------------------+------+-------------|
