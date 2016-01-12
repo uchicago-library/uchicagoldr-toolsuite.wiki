@@ -8,19 +8,19 @@
 | accession | str  |             |
 |-----------+------+-------------|
 *** methods
-| name                              | parameters      | output    |
-|-----------------------------------+-----------------+-----------|
-| add_items                         | Item            | none      |
-| get_accession                     | none            | str       |
-| set_accession                     | str             | none      |
-| get_root_path                     | none            | str       |
-| mint_accession_identifier         | none            | str       |
-| convert_to_relative_path          | str, a_path=str | none      |
-| set_root_path                     | str             | none      |
-| find_accession_from_relative_path | a_path=str      | str       |
-| collect_from_directory_tree       | str, str        | none      |
-| walk_directory_picking_files      | str             | generator |
-|-----------------------------------+-----------------+-----------|
+| name                              | visibility | parameters      | output    |
+|-----------------------------------+------------+-----------------+-----------|
+| add_items                         | public     | Item            | none      |
+| get_accession                     | public     | none            | str       |
+| set_accession                     | public     | str             | none      |
+| get_root_path                     | public     | none            | str       |
+| mint_accession_identifier         | public     | none            | str       |
+| convert_to_relative_path          | public     | str, a_path=str | none      |
+| set_root_path                     | public     | str             | none      |
+| find_accession_from_relative_path | public     | a_path=str      | str       |
+| collect_from_directory_tree       | public     | str, str        | none      |
+| walk_directory_picking_files      | public     | str             | generator |
+|-----------------------------------+------------+-----------------+-----------|
 ** Batch
 *** attributes
 |-------+------+-------------|
@@ -29,20 +29,20 @@
 | items | list |             |
 |-------+------+-------------|
 *** methods
-| name                 | parameters | output             |
-|----------------------+------------+--------------------|
-| add_item             | Item       | (Boolean,Exception |
-| get_item_by_index    | int        | Item               |
-| get_item             | Item       | Item               |
-| remove_item_by_index | int        | Item               |
-| pop_item_by_index    | int        | Item               |
-| remove_item          | Item       | none               |
-| pop_items            | list       | none               |
-| set_items            | list       | none               |
-| set_items_gen        | generator  | none               |
-| set_items_iter       | iterator   | none               |
-| get_items            | none       | Item               |
-|----------------------+------------+--------------------|
+| name                 | private | parameters | output             |
+|----------------------+---------+------------+--------------------|
+| add_item             | public  | Item       | (Boolean,Exception |
+| get_item_by_index    | public  | int        | Item               |
+| get_item             | public  | Item       | Item               |
+| remove_item_by_index | public  | int        | Item               |
+| pop_item_by_index    | public  | int        | Item               |
+| remove_item          | public  | Item       | none               |
+| pop_items            | public  | list       | none               |
+| set_items            | public  | list       | none               |
+| set_items_gen        | public  | generator  | none               |
+| set_items_iter       | public  | iterator   | none               |
+| get_items            | public  | none       | Item               |
+|----------------------+---------+------------+--------------------|
 ** Directory
 *** attributes
 | name           | type | description |
@@ -50,13 +50,13 @@
 | directory_path | str  |             |
 |----------------+------+-------------|
 *** methods
-| name                         | parameters | output    |
-|------------------------------+------------+-----------|
-| walk_directory_picking_files | none       | generator |
-| populate                     | none       | none      |
-| add_item                     | Item       | none      |
-| clean_out_directory_tree     | none       | none      |
-|------------------------------+------------+-----------|
+| name                         | private | parameters | output    |
+|------------------------------+---------+------------+-----------|
+| walk_directory_picking_files | public  | none       | generator |
+| populate                     | public  | none       | none      |
+| add_item                     | public  | Item       | none      |
+| clean_out_directory_tree     | public  | none       | none      |
+|------------------------------+---------+------------+-----------|
 ** FileWalker
 *** attributes
 | name  | type | description |
@@ -64,10 +64,10 @@
 | items | list |             |
 |-------+------+-------------|
 *** methods
-| name           | parameters | output    |
-|----------------+------------+-----------|
-| walk_directory | none       | generator |
-|----------------+------------+-----------|
+| name           | private | parameters | output    |
+|----------------+---------+------------+-----------|
+| walk_directory | public  | none       | generator |
+|----------------+---------+------------+-----------|
 ** MoveableItems
 *** attributes
 | name  | type   | description |
@@ -75,10 +75,10 @@
 | items | list   |             |
 |-------+--------+-------------|
 *** methods
-| name     | parameters | output  |
-|----------+------------+---------|
-| add_item | Item       | boolean |
-|----------+------------+---------|
+| name     | private | parameters | output  |
+|----------+---------+------------+---------|
+| add_item | public  | Item       | boolean |
+|----------+---------+------------+---------|
 ** StagingDirectory
 *** attributes
 | name           | type    | description |
@@ -91,26 +91,26 @@
 | exists_on_disk | boolean |             |
 |----------------+---------+-------------|
 *** methods
-| name                      | parameters                                                         | output                        |
-|---------------------------+--------------------------------------------------------------------+-------------------------------|
-| spawn                     | none                                                               | none                          |
-| get_data_path             | none                                                               | str                           |
-| set_data_path             | str                                                                | none                          |
-| get_admin_path            | none                                                               | str                           |
-| set_admin_path            | str                                                                | none                          |
-| get_exists_on_disk        | none                                                               | boolean                       |
-| set_exists_on_disk        | boolean                                                            | none                          |
-| validate                  | none                                                               | (boolean, str, str, str, str) |
-| validate_organization     | (str, list, list)                                                  | (boolean, dict)               |
-| read_fixity_log           | str                                                                | dict                          |
-| validate_contained_folder | str                                                                | (boolean, dict)               |
-| audit                     | str                                                                | (boolean, dict)               |
-| ingest                    | str, prefix=str, containingFolder=str, rehash=boolean, pattern=str | none                          |
-| getImmediateSubDirs       | str                                                                | list                          |
-| move_files_into_staging   | str, str, str, str                                                 | IOData                        |
-| hash_files_at_origin      | str, str, str, str                                                 | none                          |
-| write_fixity_log          | str, str, str                                                      | none                          |
-|---------------------------+--------------------------------------------------------------------+-------------------------------|
+| name                      | private | parameters                                                         | output                        |
+|---------------------------+---------+--------------------------------------------------------------------+-------------------------------|
+| spawn                     | public  | none                                                               | none                          |
+| get_data_path             | public  | none                                                               | str                           |
+| set_data_path             | public  | str                                                                | none                          |
+| get_admin_path            | public  | none                                                               | str                           |
+| set_admin_path            | public  | str                                                                | none                          |
+| get_exists_on_disk        | public  | none                                                               | boolean                       |
+| set_exists_on_disk        | public  | boolean                                                            | none                          |
+| validate                  | public  | none                                                               | (boolean, str, str, str, str) |
+| validate_organization     | private | (str, list, list)                                                  | (boolean, dict)               |
+| read_fixity_log           | private | str                                                                | dict                          |
+| validate_contained_folder | private | str                                                                | (boolean, dict)               |
+| audit                     | public  | str                                                                | (boolean, dict)               |
+| ingest                    | public  | str, prefix=str, containingFolder=str, rehash=boolean, pattern=str | none                          |
+| getImmediateSubDirs       | private | str                                                                | list                          |
+| move_files_into_staging   | private | str, str, str, str                                                 | IOData                        |
+| hash_files_at_origin      | private | str, str, str, str                                                 | none                          |
+| write_fixity_log          | private | str, str, str                                                      | none                          |
+|---------------------------+---------+--------------------------------------------------------------------+-------------------------------|
 * Node classes
 ** AccessionItem
 *** attributes
@@ -122,22 +122,22 @@
 | destination        |      |             |
 |--------------------+------+-------------|
 *** methods
-| name                                       | parameters | output |
-|--------------------------------------------+------------+--------|
-| get_root_path                              | none       | str    |
-| set_root_path                              | str        | none   |
-| find_canonical_filepath                    | none       | str    |
-| set_canonical_filepath                     | str        | none   |
-| get_canonical_filepath                     | none       | str    |
-| find_file_accession                        | none       | str    |
-| set_accession                              | str        | none   |
-| get_accession                              | none       | str    |
-| set_destination_path                       | str        | none   |
-| move_into_new_locaiton                     | none       | none   |
-| copy_source_directory_tree_to_destionation | none       | none   |
-| clean_out_source_directory_tree            | none       | none   |
-| set_destionation_ownership                 | str,str    | none   |
-|--------------------------------------------+------------+--------|
+| name                                       | private | parameters | output |   |
+|--------------------------------------------+---------+------------+--------+---|
+| get_root_path                              |         | none       | str    |   |
+| set_root_path                              |         | str        | none   |   |
+| find_canonical_filepath                    |         | none       | str    |   |
+| set_canonical_filepath                     |         | str        | none   |   |
+| get_canonical_filepath                     |         | none       | str    |   |
+| find_file_accession                        |         | none       | str    |   |
+| set_accession                              |         | str        | none   |   |
+| get_accession                              |         | none       | str    |   |
+| set_destination_path                       |         | str        | none   |   |
+| move_into_new_locaiton                     |         | none       | none   |   |
+| copy_source_directory_tree_to_destionation |         | none       | none   |   |
+| clean_out_source_directory_tree            |         | none       | none   |   |
+| set_destionation_ownership                 |         | str,str    | none   |   |
+|--------------------------------------------+---------+------------+--------+---|
 ** Item
 *** attributes
 | name      | type | description |
@@ -148,36 +148,36 @@
 | mimetype  | str  |             |
 |-----------+------+-------------|
 *** methods
-| name                                  | parameter          | output                                 |
-|---------------------------------------+--------------------+----------------------------------------|
-| test_readability                      | none               | boolean                                |
-| set_readability                       | str                | none                                   |
-| read_file                             | none               | none                                   |
-| read_file_binary                      | none               | IOData                                 |
-| find_md5_hash                         | none               | str                                    |
-| find_sha256_hash                      | none               | str                                    |
-| find_hash_of_file                     | str, blocksize=int | bool                                   |
-| set_md5                               | str                | none                                   |
-| set_sha256                            | str                | none                                   |
-| get_md5                               | none               | str                                    |
-| get_sha256                            | none               | str                                    |
-| get_file_path                         | none               | str                                    |
-| set_file_path                         | none               | str                                    |
-| find_file_name                        | none               | str                                    |
-| find_file_name_no_extension           | none               | str                                    |
-| find_file_extension                   | none               | str                                    |
-| set_file_extension                    | str                | none                                   |
-| get_file_extension                    | none               | str                                    |
-| find_file_size                        | none               | int                                    |
-| set_file_size                         | int                | none                                   |
-| get_file_size                         | str                | int                                    |
-| find_file_mime_type_from_extension    | none               | str or (boolean,Exception)             |
-| find_file_mime_type_from_magic_number | none               | str or (boolean,Exception)             |
-| set_file_mime_type                    | str                | none                                   |
-| get_file_mime_type                    | none               | str                                    |
-| find_technical_metadata               | none               | boolean                                |
-| find_matching_object_pattern          | str                | namedtuple with attributes status,data |
-|---------------------------------------+--------------------+----------------------------------------|
+| name                                  | private | parameter          | output                                 |
+|---------------------------------------+---------+--------------------+----------------------------------------|
+| test_readability                      |         | none               | boolean                                |
+| set_readability                       |         | str                | none                                   |
+| read_file                             |         | none               | none                                   |
+| read_file_binary                      |         | none               | IOData                                 |
+| find_md5_hash                         |         | none               | str                                    |
+| find_sha256_hash                      |         | none               | str                                    |
+| find_hash_of_file                     |         | str, blocksize=int | bool                                   |
+| set_md5                               |         | str                | none                                   |
+| set_sha256                            |         | str                | none                                   |
+| get_md5                               |         | none               | str                                    |
+| get_sha256                            |         | none               | str                                    |
+| get_file_path                         |         | none               | str                                    |
+| set_file_path                         |         | none               | str                                    |
+| find_file_name                        |         | none               | str                                    |
+| find_file_name_no_extension           |         | none               | str                                    |
+| find_file_extension                   |         | none               | str                                    |
+| set_file_extension                    |         | str                | none                                   |
+| get_file_extension                    |         | none               | str                                    |
+| find_file_size                        |         | none               | int                                    |
+| set_file_size                         |         | int                | none                                   |
+| get_file_size                         |         | str                | int                                    |
+| find_file_mime_type_from_extension    |         | none               | str or (boolean,Exception)             |
+| find_file_mime_type_from_magic_number |         | none               | str or (boolean,Exception)             |
+| set_file_mime_type                    |         | str                | none                                   |
+| get_file_mime_type                    |         | none               | str                                    |
+| find_technical_metadata               |         | none               | boolean                                |
+| find_matching_object_pattern          |         | str                | namedtuple with attributes status,data |
+|---------------------------------------+---------+--------------------+----------------------------------------|
 ** MoveableItem
 *** attributes
 | name             | type | description |
@@ -190,13 +190,13 @@
 | sha256           | str  |             |
 |------------------+------+-------------|
 *** methods
-| name                            | parmaeter | output                                  |
-|---------------------------------+-----------+-----------------------------------------|
-| calculate_destionation_location | none      | str                                     |
-| set_destination_path            | str       | none                                    |
-| copy_into_new_location          | none      | nametuple with attribute status,message |
-| copy_source_directory_tree      | none      | none                                    |
-| set_destination_ownership       | str       | (boolean, Exception)                    |
-| set_destination_group           | str       | (boolean, Exception                     |
-|---------------------------------+-----------+-----------------------------------------|
+| name                            | private | parmaeter | output                                  |
+|---------------------------------+---------+-----------+-----------------------------------------|
+| calculate_destionation_location |         | none      | str                                     |
+| set_destination_path            |         | str       | none                                    |
+| copy_into_new_location          |         | none      | nametuple with attribute status,message |
+| copy_source_directory_tree      |         | none      | none                                    |
+| set_destination_ownership       |         | str       | (boolean, Exception)                    |
+| set_destination_group           |         | str       | (boolean, Exception                     |
+|---------------------------------+---------+-----------+-----------------------------------------|
 
