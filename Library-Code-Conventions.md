@@ -12,5 +12,3 @@ The uchicagoldr-primary library code abides by (or at least tries to abide by) t
 * Public methods should, whenever possible and appropriate, return an instance of the `Output` class.
 * Private methods should be proceeded by an underscore.
   * Eg: `def _private_method(self)`
-* Exceptionally private methods should be proceeded by two underscores
-  * Eg: `def __this_should_probably_never_be_called(self)`
