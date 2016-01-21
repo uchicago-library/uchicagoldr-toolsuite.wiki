@@ -9,6 +9,6 @@ The uchicagoldr-primary library code abides by (or at least tries to abide by) t
   * Eg: `this_is_a_variable_name, item, the_original_record`
 * Method names should be in snake case.
   * Eg: `def get_record(self)`
-* Public methods should, whenever possible and appropriate, return an instance of the `Output` class.
+* Public methods should, whenever possible and appropriate but excluding getters, return an instance of the `Output` class.
 * Private methods should be proceeded by an underscore.
   * Eg: `def _private_method(self)`
