@@ -1,4 +1,4 @@
-* modules
+# modules
 
 Modules are the files containing the classes. Each module should have the following information delineated at the top of the file
 
@@ -19,14 +19,14 @@ __version__
 
 A module must also have a short description (1-3 sentences) describing what the purpose of this module is.
 
-* classes
+# classes
 
 A class should be described with a multi-line doc-string describing the attributes of the class and delineating the arguments and keyword arguments passed to the initialization function.
 
-* methods
+# methods
 
 A method should have a multi-line doc-string describing the arguments and keyword arguments passed to this method with the type and purpose of that argument. It should also have a 1-3 sentence description of what this method does and why it is present in the code.
 
-* constructors
+# constructors
 
 A constructor method should have a multi-line doc-string describing all of the activity occurring in object initialization to make this object a usable object.
