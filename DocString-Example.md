@@ -11,11 +11,12 @@ Modules are the files containing the classes. Each module should have the follow
 
 These should be defined as internal variables like so
 __author__
-__email__
-__company__
-__copyright__
-__publication__
-__version__
+
+* email
+* company
+* copyright
+* publication
+* version
 
 A module must also have a short description (1-3 sentences) describing what the purpose of this module is.
 
