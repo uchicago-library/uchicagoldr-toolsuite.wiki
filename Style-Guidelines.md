@@ -10,8 +10,8 @@
 * Private methods should be proceeded by an underscore.
   * Eg: `def _private_method(self)`
 * Classes should aim to provide as much functionality through "special" functions as possible by implementing when appropriate...
-  * __str__()
-  * __repr__()
-  * __eq__()
-  * __iter__()
+  * \_\_str\_\_()
+  * \_\_repr\_\_()
+  * \_\_eq\_\_()
+  * \_\_iter\_\_()
   * etc.
