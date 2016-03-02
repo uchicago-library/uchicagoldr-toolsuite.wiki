@@ -9,7 +9,7 @@
   * Eg: `def get_record(self)`
 * Private methods should be proceeded by an underscore.
   * Eg: `def _private_method(self)`
-* Classes should aim to provide as much functionality through "special" functions as possible by implementing when appropriate...
+* In the interest of making portable code, classes should aim to provide as much functionality through "special" functions as possible by implementing when appropriate...
   * \_\_str\_\_()
   * \_\_repr\_\_()
   * \_\_eq\_\_()
