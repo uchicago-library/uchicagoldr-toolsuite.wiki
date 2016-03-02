@@ -17,3 +17,5 @@
   * etc.
 * Finalized work should include documentation at least at the docstring level.
   * Docstrings should attempt to abide by [PEP 257](https://www.python.org/dev/peps/pep-0257/) and [PEP 287](https://www.python.org/dev/peps/pep-0287/)
+  * See an [[example here][docstringexample]]
+
