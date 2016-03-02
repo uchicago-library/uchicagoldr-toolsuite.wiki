@@ -10,12 +10,12 @@ Modules are the files containing the code. Each module should have the following
 6. version = the current version of this code expressed as X.Y.Z where X is the major version, Y is the minor version and Z is the patch version.
 
 These should be defined as internal variables like so
-* author
-* email
-* company
-* copyright
-* publication
-* version
+* \__author\__
+* \__email\__
+* \__company\__
+* \__copyright\__
+* \__publication\__
+* \__version\__
 
 A module must also have a short description (1-3 sentences) describing what the purpose of this module is.
 
