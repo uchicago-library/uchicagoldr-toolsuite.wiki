@@ -21,7 +21,7 @@ A module must also have a short description (1-3 sentences) describing what the 
 
 # classes
 
-A class should be described with a multi-line doc-string describing the attributes of the class and delineating the arguments and keyword arguments passed to the initialization function.
+A class should be described with a multi-line doc-string describing the attributes of the class.
 
 # methods
 
@@ -29,4 +29,4 @@ A method should have a multi-line doc-string describing the arguments and keywor
 
 # constructors
 
-A constructor method should have a multi-line doc-string describing all of the activity occurring in object initialization to make this object a usable object.
+A constructor method should have a multi-line doc-string describing all of the activity occurring in object initialization to make this object a usable object.  It should also delineate the arguments and keyword arguments passed to the initialization function.
