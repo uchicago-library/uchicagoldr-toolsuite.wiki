@@ -1,0 +1,17 @@
+# Style Guidelines for the uchicagoldr Code Base #
+
+* When possible code should abide by the guidelines established by [PEP8](http://legacy.python.org/dev/peps/pep-0008/)
+* Classes should be named in camel case, including a capital first letter. When utilizing acronyms the acronyms should be in all uppercase.
+  * Eg: `Stager, LDRConfiguration`
+* Variables should be named in snake case, and as often as possible be named informatively.
+  * Eg: `this_is_a_variable_name, item, the_original_record`
+* Method names should be in snake case.
+  * Eg: `def get_record(self)`
+* Private methods should be proceeded by an underscore.
+  * Eg: `def _private_method(self)`
+* Classes should aim to provide as much functionality through "special" functions as possible by implementing when appropriate...
+  * __str__()
+  * __repr__()
+  * __eq__()
+  * __iter__()
+  * etc.
