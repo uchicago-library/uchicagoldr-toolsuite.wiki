@@ -38,7 +38,7 @@ number_of_something (int): a number associated with this instance
 """
 ```
 
-# methods
+# methods/functions
 
 A method should have a multi-line doc-string describing the arguments and keyword arguments passed to this method with the type and purpose of that argument. It should also have a 1-3 sentence description of what this method does and why it is present in the code.
 
@@ -58,9 +58,10 @@ __KWArgs__
 
 to_file (str): a filepath you could write to
 
-__returns__
+__Returns__
 
-(list): a list full of things derived from arguments and attributes.
+(list or None): a list full of things derived from arguments and attributes.
+or None if the list is empty.
 """
 ```
 
