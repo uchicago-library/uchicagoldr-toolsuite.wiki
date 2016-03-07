@@ -33,8 +33,8 @@ More information can go in a couple more lines.
 
 __Attributes__
 
-name (str): the name of this instance
-number_of_something (int): a number associated with this instance
+* name (str): the name of this instance
+* number_of_something (int): a number associated with this instance
 """
 ```
 
@@ -51,16 +51,16 @@ More info can go here, but try to keep it concise.
 
 __Args__
 
-a (int): the first arg. Its used for...
-b (str): the second arg. Its used for...
+1. a (int): the first arg. Its used for...
+2. b (str): the second arg. Its used for...
 
 __KWArgs__
 
-to_file (str): a filepath you could write to
+* to_file (str): a filepath you could write to
 
 __Returns__
 
-(list or None): a list full of things derived from arguments and attributes.
+* (list or None): a list full of things derived from arguments and attributes.
 or None if the list is empty.
 """
 ```
@@ -76,12 +76,12 @@ Initializes an instance of some class. This class is for stuff.
 
 __Args__
 
-name (str): The string that is loaded into the instances name attribute.
+1. name (str): The string that is loaded into the instances name attribute.
 Used for determining blah blah blah....
 
 __KWArgs__
 
-number_of_something (int): An integer whose value divided by two is loaded into the instances number_of_something attribute.
+* number_of_something (int): An integer whose value divided by two is loaded into the instances number_of_something attribute.
 It is divided by two for this reason, and is used to do the following...
 """
 ```
