@@ -12,37 +12,37 @@ Accessioning materials into the digital repository is the process whereby files 
 
     ```basic syntax for command line stager goes here```
 
-    * for more detail in regards to the use of the stager utility please see: (link to stager utility)
+    * [More information on the Stager](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Stager-Utility)
 
 2. Prune the staged files once all sources have been initially staged
 
     ```basic syntax for command line pruner goes here```
 
-    * for more detail in regards to the use of the pruner utility please see: (link to pruner utility)
+    * [More information on the Pruner](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Pruning-Utility)
 
 3. Create the initial PREMIS records for the staged files
 
     ```basic syntax for command line premis-creator goes here```
 
-    * for more detail in regards to the use of the PREMIS record creator utility please see: (link to premis creator utility)
+    * [More information on the Premis Creator](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Premis-Creator)
 
 4. Generate preservation stable file formats for the staged materials (if required)
 
     ```basic syntax for command line file-converter goes here```
 
-    * for more detail in regards to the use of the file-conversion utility please see: (link to file conversion utility)
+    * [More information on the File Converter](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-File-Converter)
 
 5. Generate technical metadata for the staged materials
 
     ```basic syntax for technical metadata creator goes here```
 
-    * for more detail in regards to the use of the technical-metadata generator please see: (link to tech md utility)
+    * [More information on the Technical Metadata Creator](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Technical-Metadata-Creator)
 
 6. Apply a restriction code to the staged materials
 
     ```basic syntax for PREMIS restriction editor goes here```
 
-    * for more detail in regards to the use of the premis restriction code editor please see: (link to PREMIS restriction editor)
+    * [More information on the PREMIS Restriction Editor] (https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Premis-Restriction-Editor)
 
 7. Create an accession record from the originating acquisition record
 
