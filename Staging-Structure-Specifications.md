@@ -1,0 +1,1 @@
+staging structure spec placeholder
