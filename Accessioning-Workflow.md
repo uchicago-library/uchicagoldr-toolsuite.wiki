@@ -48,11 +48,13 @@ Accessioning materials into the digital repository is the process whereby files 
 
     ```basic syntax/steps for creating an accession record form a acq record goes here```
 
-    * for more detail in regards to the use of the accession record creator utility please see: (link)
+    * [More information on the accession record creation process](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Accession-Record-Creator)
+    * [The Accession Record Specification](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Accession-Record-Specification)
 
 8. Mark the record for ingest into the long term storage disk space
 
     ```syntax for editing acc record to ready for ingest here```
+    * [The Accession Record Specification](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Accession-Record-Specification)
 
 ### Archiving
 
