@@ -22,7 +22,7 @@ Accessioning materials into the digital repository is the process whereby files 
 
 3. Create the initial PREMIS records for the staged files
 
-    ```basic syntax for command line premis-creator goes here```
+    ```premis_creator.py [path to staging directory]```
 
     * [More information on the Premis Creator](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Premis-Creator)
 
