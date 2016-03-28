@@ -1,10 +1,12 @@
 # Accessioning Workflow
 
 ## Introduction
+
     Accessioning materials into the digital repository is the process whereby files from any uncontrolled extra-repository source are transferred into the holdings of the digital repository. During this process the materials are minimally described for ingest, stabilized, and their fixity is established for assuring their contents during storage and transfers. The uchicago library digital repository accessioning process involves several distinct steps which facilitate this process, which can be roughly separated into two categories: Staging and Archiving.
 
 ## Steps
-### 1) Staging
+
+### Staging
 
     1) Create the staging directory, and move the files *or* continue moving new sources into a previously created staging directory
 
@@ -52,6 +54,6 @@
 
     ```syntax for editing acc record to ready for ingest here```
 
-### 2) Archiving
+### Archiving
 
     1)
