@@ -40,7 +40,7 @@ Accessioning materials into the digital repository is the process whereby files 
 
 6. Apply a restriction code to the staged materials
 
-    ```basic syntax for PREMIS restriction editor goes here```
+    ```premis_restriction_setter [path to staging structure] [restriction code]```
 
     * [More information on the PREMIS Restriction Editor] (https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Premis-Restriction-Editor)
 
