@@ -1,4 +1,4 @@
-- [The Acquisitions Interface]
+- [The Acquisitions Interface](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Acquisitions-Interface)
     - Prepares initial records of incoming digital materials
 - [The Stager Utility](https://github.com/uchicago-library/uchicagoldr-primary/wiki/The-Stager-Utility)
     - Moves files from addressable locations into LDR Staging Structures
