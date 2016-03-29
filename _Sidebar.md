@@ -5,5 +5,5 @@
 - [Workflows](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Workflows)
 - [Utilities](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Utilities)
 - [Specifications](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Specifications)
-- [Project Information]
+- [Project Information](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Project-Information)
 - [Project Guidelines](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Project-Guidelines)
