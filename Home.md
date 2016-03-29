@@ -1,4 +1,4 @@
-This is a code base attempting to define the workflows required for the uchicago-library ldr. It is unlikely to be of immediate use to anyone who does not work on this project.
+This is a code base currently in beta and undergoing rapid development. It is unlikely to be of immediate use to anyone who does not work on this project.
 
 ## [About](https://github.com/uchicago-library/uchicagoldr-primary/wiki/About-the-UChicago-Library-Digital-Repository)
 
