@@ -1,1 +1,1 @@
-placeholder workflows page
+- [Accessioning Workflow](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Accessioning-Workflow)
