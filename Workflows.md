@@ -1,1 +1,3 @@
 - [Accessioning Workflow](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Accessioning-Workflow)
+    - Moves digital material from outside locations into LDR file level long term storage
+- [Processing Workflow](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Processing-Workflow)
