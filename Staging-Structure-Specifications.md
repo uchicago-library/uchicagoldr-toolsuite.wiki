@@ -1,1 +1,1 @@
-staging structure spec placeholder
+- [Staging Structure Specifications](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Staging-Structure-Specifications)
