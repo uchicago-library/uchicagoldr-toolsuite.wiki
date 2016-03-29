@@ -1,1 +1,1 @@
-- [Snapshot of Classes]
+- [Snapshot of Classes](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Snapshot-of-classes)
