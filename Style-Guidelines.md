@@ -18,4 +18,11 @@
 * Finalized work should include documentation at least at the docstring level.
   * Docstrings should attempt to abide by [PEP 257](https://www.python.org/dev/peps/pep-0257/) and [PEP 287](https://www.python.org/dev/peps/pep-0287/)
   * See a description of [requirements here](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Doc-string-Guidelines)
+* Imports should be arranged as follows at the top of a module
+  * Imports of builtins
+    * eg: ```from sys import argv```
+  * Imports from third party libraries
+    * eg: ```from magic import from_file```
+  * Imports from project libraries
+    * eg: ```from uchicagoldr.stager import Stager```
 
