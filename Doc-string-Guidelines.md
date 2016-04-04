@@ -1,6 +1,6 @@
 # modules
 
-Modules are the files containing the code. Each module should have the following information delineated at the top of the file
+Modules are the files containing the code. Each module should have the following information delineated at the top of the file, below the import statements
 
 1. author = who is writing this code?
 2. email = how do I contact this person with questions?
