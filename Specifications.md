@@ -36,6 +36,52 @@ A Material Suite is a collection of several LDRItems bound together and organize
 
 ## Staging Directory
 
+A Staging Directory is a common serialization of the staging environment which facilitates easy browsing of the staged materials via a standard file system browser. It also allows for easy re-ingestion into the abstract Staging Structure data format. This is the Staging Directory implementation used by the UChicago Library Digital Repository Tool Suite.
+
+The layout of each Staging Directory is as follows:
+
+> Italicized portions represent variable values explained in relation to the Staging Structure in the explanation section.
+
+> Entries with an appended "/" represent directories.
+
+> "..." is used to imply repeating entries
+
+> "[...]" is used to imply omitted repeated information
+
+
+* _Staging Root_/
+    * _Staging ID_/
+        * admin/
+            * notes/
+                * <i>administrative note.txt</i>
+                * <i>note_about_particular_issue_in_segment.pdf</i>
+            * legal/
+                * <i>legal_agreement.txt</i>
+                * <i>scanned_doc.pdf</i>
+            * accession_records/
+                * <i>accession_record.json</i>
+            * _prefix1_/
+                * PREMIS/
+                    * <i>examplefile.txt</i>.premis.xml
+                    * <i>thistoo.jpg</i>.premis.xml
+                    * <i>thistoo.jpg.presform.tif</i>.premis.xml
+                    * <i>originating_dir</i>/
+                        * <i>file_in_dir.docx</i>.premis.xml
+                        * <i>file_in_dir.docx.presform.txt</i>.premis.xml
+                        * <i>file_in_dir.docx.presform.pdf</i>.premis.xml
+                * TECHMD/
+                * manifest.txt
+            * _prefix2_/
+                * [...]
+            * ...
+        * data/
+            * _prefix1_/
+                * 
+            * _prefix2_/
+                * [...]
+            * ...
 
 
 ## Archive Directory
+
+[Archive Directory Specification coming soon]
