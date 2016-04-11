@@ -22,12 +22,20 @@ A Staging Structure is an organization of materials optimized for manipulating t
 
 ## Archive Structure
 
+An Archive Structure is an organization of materials optimized for long term storage of those materials and taking archival action on those materials inside of of the archival portion of the digital repository. An archival structure contains and provides access to Segment Structures via their identifiers. It's own identifier is an "Archive ID" which should uniquely identify it in the domain of the Archive Environment.
+
 ## Segment Structure
 
+A Segment Structure is a portion of a larger structure. Segment Structures contain an identifier which is composed of an indicative plaintext string and a numerical identifier. These two pieces of information concatenated together (eg: cd1, dvd74) become the Segment Structure identifier. Segment Structures contain a list of material suites and provide access to them via the LDR_Names of their components.
+
 ## Material Suite Structure
+
+A Material Suite is a collection of several LDRItems bound together and organized which represent a single "resource unit." Most often this is an original file and its associated metadata files an alternate copies. Material Suites provide access to their component parts sequentially via their category. 
 
 # Implementation Specifications
 
 ## Staging Directory
+
+
 
 ## Archive Directory
