@@ -1,6 +1,6 @@
 # Introduction
 
-The University of Chicago Library Digital Repository Tool Suite (LDR) is meant to work in combination with a suitable disk backup architecture in order to facilitate building a repository space that facilitates storage, organization, and access for digital materials in an archival setting.
+The University of Chicago Library Digital Repository Tool Suite (LDR) is meant to work in combination with a suitable disk backup architecture in order to facilitate building a repository space that facilitates storage, organization, and access for digital materials in an archival setting. It implements the UChicago Library Digital Repository Specifications.
 
 # Design Goals
 
