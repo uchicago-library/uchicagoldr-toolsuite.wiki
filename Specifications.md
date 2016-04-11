@@ -2,7 +2,11 @@
 
 ## Staging Environment
 
+The Staging Environment is the domain in which Staging Structures reside. It should be addressable through some implementation specific location identifier.
+
 ## Archive Environment
+
+The Archive Environment is the domain in which the Archive Structures reside. It should be addressable through some implementation specific location identifier.
 
 ## Structure
 
