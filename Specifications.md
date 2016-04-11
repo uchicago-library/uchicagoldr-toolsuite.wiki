@@ -28,7 +28,7 @@ An Archive Structure is an organization of materials optimized for long term sto
 
 ## Segment Structure
 
-A Segment Structure is a portion of a larger structure. Segment Structures contain an identifier which is composed of an indicative plaintext string and a numerical identifier. These two pieces of information concatenated together (eg: cd1, dvd74) become the Segment Structure identifier. Segment Structures contain a list of material suites and provide access to them via the LDR_Names of their components.
+A Segment Structure is a portion of a larger structure. Segment Structures contain an identifier which is composed of an indicative plaintext string and a numerical identifier. These two pieces of information concatenated together (eg: cd1, dvd74) become the Segment Structure identifier. Segment Structures contain a list of material suites and provide access to them.
 
 ## Material Suite Structure
 
