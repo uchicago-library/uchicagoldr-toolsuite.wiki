@@ -1,6 +1,6 @@
 # Data Specifications
 
-The UChicago Library Digital Repository data specifications are meant to model archival material effectively for operation on in RAM via compliant utilities.
+The UChicago Library Digital Repository data specifications are meant to model archival material effectively for operation on in RAM via compliant utilities, serialization to a variety of formats and destinations via compliant writers, and repopulation of memory structures via compliant readers.
 
 ## Staging Environment
 
