@@ -48,6 +48,7 @@ The layout of each Staging Directory is as follows:
 
 > "[...]" is used to imply omitted repeated information
 
+### Directory Layout
 
 * _Staging Root_/
     * _Staging ID_/
@@ -94,6 +95,7 @@ The layout of each Staging Directory is as follows:
                 * [...]
             * ...
 
+### Explanations
 
 ## Archive Directory
 
