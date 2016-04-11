@@ -70,13 +70,26 @@ The layout of each Staging Directory is as follows:
                         * <i>file_in_dir.docx.presform.txt</i>.premis.xml
                         * <i>file_in_dir.docx.presform.pdf</i>.premis.xml
                 * TECHMD/
+                    * <i>examplefile.txt</i>.fits.xml
+                    * <i>thistoo.jpg</i>.fits.xml
+                    * <i>thistoo.jpg.presform.tif</i>.fits.xml
+                    * <i>originating_dir</i>/
+                        * <i>file_in_dir.docx</i>.fits.xml
+                        * <i>file_in_dir.docx.presform.txt</i>.fits.xml
+                        * <i>file_in_dir.docx.presform.pdf</i>.fits.xml
                 * manifest.txt
             * _prefix2_/
                 * [...]
             * ...
         * data/
             * _prefix1_/
-                * 
+                    * <i>examplefile.txt</i>
+                    * <i>thistoo.jpg</i>
+                    * <i>thistoo.jpg.presform.tif</i>
+                    * <i>originating_dir</i>/
+                        * <i>file_in_dir.docx</i>
+                        * <i>file_in_dir.docx.presform.txt</i>
+                        * <i>file_in_dir.docx.presform.pdf</i>
             * _prefix2_/
                 * [...]
             * ...
