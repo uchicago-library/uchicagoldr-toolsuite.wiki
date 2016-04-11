@@ -102,13 +102,13 @@ The layout of each Staging Directory is as follows:
 * <b>data</b>: A containing folder for data items. Contains a folder for each Segment Structure
 * <b>admin</b>: A containing folder for support administrative data about the accession. Contains several accession level directories for elements of the Staging Structure and "prefix directories" for each Segment Structure.
 * <b>prefix#</b>: The identifier of the Segment Structure
-
-* <b>PREMIS</b>: A directory which contains all the LDR Items in the Staging Structures premis array. Serialized to files on disk according to their ldr_name
-* <b>TECHMD</b>: A directory which contains all the LDR Items in the Staging Structures technical metadata array. Serialized to files on disk according to their ldr_name
-* <b>accession_records</b>: A directory which contains all the LDR Items in the Staging Structures accession_records array. Serialized to files on disk according to their ldr_name
-* <b>legal</b>: A directory which contains all of the LDR Items in the Staging Structures legal array. Serialized to files on disk according to their ldr_name.
-* <b>notes</b>: A directory which contains all of the LDR Items in the Staging Structures notes array. Serialized to files on disk according to their ldr_name.
-* <b>manifest.txt</b>: The transfer manifest for the contents of each prefix directory
+* <b>admin prefix dir contents</b>
+    * <b>PREMIS</b>: A directory which contains all the LDR Items in the Staging Structures premis array. Serialized to files on disk according to their ldr_name
+    * <b>TECHMD</b>: A directory which contains all the LDR Items in the Staging Structures technical metadata array. Serialized to files on disk according to their ldr_name
+    * <b>accession_records</b>: A directory which contains all the LDR Items in the Staging Structures accession_records array. Serialized to files on disk according to their ldr_name
+    * <b>legal</b>: A directory which contains all of the LDR Items in the Staging Structures legal array. Serialized to files on disk according to their ldr_name.
+    * <b>notes</b>: A directory which contains all of the LDR Items in the Staging Structures notes array. Serialized to files on disk according to their ldr_name.
+    * <b>manifest.txt</b>: The transfer manifest for the contents of each prefix directory
 
 
 
