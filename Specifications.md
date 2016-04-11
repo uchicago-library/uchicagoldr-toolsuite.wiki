@@ -16,14 +16,14 @@ An LDR Item is an object representing an implementation agnostic digital content
 
 A Staging Structure is an organization of materials optimized for manipulating those materials prior to their long term storage in the archival portion of a digital repository. A Staging Structure contains and provides access to Segment Structures via their identifiers. It's own identifier is a "Staging ID" which should uniquely identify it in the domain of the Staging Environment.
 
-## ArchiveStructure
+## Archive Structure
 
-## SegmentStructure
+## Segment Structure
 
-## MaterialSuiteStructure
+## Material Suite Structure
 
 # Implementation Specifications
 
-## StagingDirectory
+## Staging Directory
 
-## ArchiveDirectory
+## Archive Directory
