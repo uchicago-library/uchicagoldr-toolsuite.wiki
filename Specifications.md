@@ -1,5 +1,7 @@
 # Data Specifications
 
+The UChicago Library Digital Repository data specifications are meant to model archival material effectively for operation on in RAM via compliant utilities.
+
 ## Staging Environment
 
 The Staging Environment is the domain in which Staging Structures reside. It should be addressable through some implementation specific location identifier.
@@ -33,6 +35,8 @@ A Segment Structure is a portion of a larger structure. Segment Structures conta
 A Material Suite is a collection of several LDRItems bound together and organized which represent a single "resource unit." Most often this is an original file and its associated metadata files an alternate copies. Material Suites provide access to their component parts sequentially via their category. 
 
 # Implementation Specifications
+
+The provided implementation specifications are meant to provide options for serializing the data held in UChicago Library Digital Repository data specifications into different formats for storage/transfer/viewing with the most appropriate tools and technologies.
 
 ## Staging Directory
 
