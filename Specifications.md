@@ -102,13 +102,16 @@ The layout of each Staging Directory is as follows:
 * <b>data</b>: A containing folder for data items. Contains a folder for each Segment Structure
 * <b>admin</b>: A containing folder for support administrative data about the accession. Contains several accession level directories for elements of the Staging Structure and "prefix directories" for each Segment Structure.
 * <b>prefix#</b>: The identifier of the Segment Structure
+* <b>accession_records</b>: A directory which contains all the LDR Items in the Staging Structures accession_records array. Serialized to files on disk according to their ldr_name
+* <b>legal</b>: A directory which contains all of the LDR Items in the Staging Structures legal array. Serialized to files on disk according to their ldr_name.
+* <b>notes</b>: A directory which contains all of the LDR Items in the Staging Structures notes array. Serialized to files on disk according to their ldr_name.
 * <b>admin prefix dir contents</b>
-    * <b>PREMIS</b>: A directory which contains all the LDR Items in the Staging Structures premis array. Serialized to files on disk according to their ldr_name
-    * <b>TECHMD</b>: A directory which contains all the LDR Items in the Staging Structures technical metadata array. Serialized to files on disk according to their ldr_name
-    * <b>accession_records</b>: A directory which contains all the LDR Items in the Staging Structures accession_records array. Serialized to files on disk according to their ldr_name
-    * <b>legal</b>: A directory which contains all of the LDR Items in the Staging Structures legal array. Serialized to files on disk according to their ldr_name.
-    * <b>notes</b>: A directory which contains all of the LDR Items in the Staging Structures notes array. Serialized to files on disk according to their ldr_name.
-    * <b>manifest.txt</b>: The transfer manifest for the contents of each prefix directory
+    * <b>PREMIS</b>: A directory which contains all the LDR Items in the Staging Structures premis array. Serialized to files on disk according to their ldr_name. These files are representative of PREMIS objects for all of the originating files as well as all of the preservation copies created which track their associated rights, agents, and events.
+    * <b>TECHMD</b>: A directory which contains all the LDR Items in the Staging Structures technical metadata array. Serialized to files on disk according to their ldr_name. These files are the output of technical metadata tools (at the moment FITS) run over the file contents.
+    * <b>manifest.txt</b>: The transfer manifest for the contents of each prefix directory, formatted appropriately for the type of transfer which took place.
+* <b>data prefix dir contents</b>
+    * <b><i>originating data</i></b>: The originating file and folder structure of the source. Or a flat file listing in the absence of an originating directory structure.
+    * <b><i>originating data</i>.presform.*</b>: Preservation stable file conversations for the originating files when a converter exists
 
 
 
