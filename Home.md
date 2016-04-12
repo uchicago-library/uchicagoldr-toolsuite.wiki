@@ -2,10 +2,10 @@ This is a code base currently in beta and undergoing rapid development. It is un
 
 ## [About](About-the-UChicago-Library-Digital-Repository-Tool-Suite)
 
-## [Workflows](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Workflows)
+## [Workflows](Workflows)
 
-## [Utilities](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Utilities)
+## [Utilities](Utilities)
 
-## [Specifications](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Specifications)
+## [Specifications](Specifications)
 
-## [Project Guidelines](https://github.com/uchicago-library/uchicagoldr-primary/wiki/Project-Guidelines)
+## [Project Guidelines](Project-Guidelines)
