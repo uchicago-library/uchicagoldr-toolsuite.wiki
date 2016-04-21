@@ -15,6 +15,8 @@ a "feature" branch or a "bug fix" branch named to be indicative of the branch
 contents (commit messages should provide more granular information). Care should
 be taken to abide by the scope provided by the branch name when committing work.
 
+Feature branches should be prefixed with "FEATURE:" and bugfix branches should be prefixed with "BUGFIX:".
+
 Branch structures of feature/bug fix branches are left to the discretion of the author of the
 feature or bug-fix. These branches should be properly merged before a pull request back into
 dev is issued.
