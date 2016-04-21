@@ -12,7 +12,7 @@ The term "Environment" is used several times in this document in order to expres
 
 # Protocol Objects
 
-## File Level
+## File Level Protocol Objects
 
 At the file level there are two primary components
 
@@ -100,3 +100,37 @@ An Archive Structure is an organization of materials optimized for long term sto
 |Key|Value|
 |---|---|
 |identifier|an identifier unique in the domain of the archive environment|
+
+## Conceptual Level Protocol Objects
+
+### File Pointer
+
+A file pointer is an object meant to be contained in a family. It is necessarily a leaf of any family tree structure. File Pointers contain an identifier that can be resolved by another system to a specific LDR Item.
+
+### Family
+
+A family is the primary organizational and descriptive unit of the conceptual level. It contains an ordered one dimensional array containing "children" which are either families themselves or file pointers. In addition to this array it contains a hierarchical record which contains descriptive metadata pertinent to itself.
+
+# Protocol Workflows
+
+Using the above protocol objects it is possible to model several major components of archival workflows
+
+## Accessioning
+
+1. Digital content is packed into LDR Items
+2. LDR Items are added to the original array in Material Suites
+3. Material Suites are added to a segment, deriving their identifier from their original data source
+4. A segment is added to a Staging Structure, deriving its identifier from the source of the original data
+5. Steps 1-4 are repeated for every segment which constitutes a single accession
+6. Accession level metadata is created, packed into LDR Items, and added to the associated Staging Structure arrays.
+
+## File Processing
+1. For each Material Suite file specific technical metadata, descriptive metadata (PREMIS) and preservation copies are created and added to the associated Material Suite categories
+
+## Archiving
+1. The Staging Structure is translated by a process into an Archive Structure
+
+## Processing
+1. The organization of the Archive Structure is translated into a family
+2. The LDR Item contents of the Archive Structure are translated into File Pointers in the family
+3. The family organization is manipulated and the organizational units described.
