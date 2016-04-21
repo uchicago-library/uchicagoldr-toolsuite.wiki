@@ -27,6 +27,7 @@ All types of structures are enumerated below
 
 #### Material Suite
 A Material Suite is a collection of several LDRItems bound together and organized which represent a single "resource unit." Most often this is an original file and its associated metadata files an alternate copies. Material Suites provide access to their component parts via their category.
+
 **Categories**
 
 |Required Category|Explanation of Contents|
@@ -59,6 +60,21 @@ A Segment Structure is a portion of a larger structure. Segment Structures conta
 |identifier|an identifier unique in the domain of the containing structure|
 
 #### Staging
-A
+A Staging Structure is an organization of materials optimized for manipulating those materials prior to their long term storage in the archival portion of a digital repository. A Staging Structure contains and provides access to Segment Structures via their identifiers. It's own identifier is a "Staging ID" which should uniquely identify it in the domain of the Staging Environment.
+
+**Categories**
+
+|Required Category|Explanation of Contents|
+|---|---|
+|accessionrecords|LDR Items representative of records containing metadata pertaining to a whole accession|
+|legalnotes|LDR Items representative of any legal documents pertaining to the accession or its segments|
+|adminnotes|LDR Items representative of any administrative materials related to the accession|
+|segments|Segment Structures which are part of the Staging Structure|
+
+**Keys**
+
+|Key|Value|
+|---|---|
+|identifier|an identifier unique in the domain of the containing structure|
 
 #### Archiving
