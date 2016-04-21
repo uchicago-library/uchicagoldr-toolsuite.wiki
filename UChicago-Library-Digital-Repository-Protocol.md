@@ -6,24 +6,26 @@ This protocol encompasses two intensely different but necessarily interconnected
 
 It is necessary to keep these two conceptions of the archival data entirely partitioned off from each other whenever possible in order to facilitate ease of both access and use for all parties who participate in the digital repository.
 
-# File Level
+# Protocol Objects
+
+## File Level
 
 At the file level there are two primary components
 
 * Library Digital Repository Items: byte stream representations of the digital contents of the repository with an associated name
 * Structures: Organizational units with categories. Each category has an associated one-dimensional array with holds units of all the same type, either LDR Items or Structures. Structures may also contain singular information keys with values.
 
-## Library Digital Repository Item
+### Library Digital Repository Item
 
 A Library Digital Repository Item (LDR Item) is a byte stream representation of a digital holding. It should implement the ability to get and set an associated name, as well as the ability to retrieve the byte content of the object and the ability to write byte content into the object.
 
-## Structure
+### Structure
 
 A Structure is an organizational unit. Every structure should specify it's required component categories and provide access to the items held in each categories associated array.
 
 All types of structures are enumerated below
 
-### Material Suite
+#### Material Suite
 A Material Suite is used to bind all of the materials pertaining to a single original file into a single structural unit
 
 **Categories**
@@ -40,8 +42,8 @@ A Material Suite is used to bind all of the materials pertaining to a single ori
 |---|---|
 |identifier|an identifier unique in the domain of the containing segment|
 
-### Segment
+#### Segment
 
-### Staging
+#### Staging
 
-### Archiving
+#### Archiving
