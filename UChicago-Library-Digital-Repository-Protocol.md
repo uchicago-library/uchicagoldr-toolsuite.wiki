@@ -27,6 +27,7 @@ All types of structures are enumerated below
 A Material Suite is used to bind all of the materials pertaining to a single original file into a single structural unit
 
 **Categories**
+
 |Required Category|Explanation of Contents|
 |---|---|
 |original|the LDR Item containing the original data|
@@ -34,6 +35,7 @@ A Material Suite is used to bind all of the materials pertaining to a single ori
 |technicalmetadata|an LDR Item containing a representation of a technical metadata record|
 |premis|an LDR Item containing a representation of a PREMIS record|
 **Keys**
+
 |Key|Value|
 |---|---|
 |identifier|an identifier unique in the domain of the containing segment|
