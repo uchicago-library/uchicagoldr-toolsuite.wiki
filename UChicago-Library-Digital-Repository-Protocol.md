@@ -22,9 +22,12 @@ A Library Digital Repository Item (LDR Item) is a byte stream representation of 
 A Structure is an organizational unit. Every structure should specify it's required component categories and provide access to the items held in each categories associated array.
 
 ### Material Suite
-|Categories|Keys|
+|Required Category|Explanation of Contents|
 |---|---|
-|presform, original, technicalmetadata, premis|identifier|
+|original||
+|presform||
+|technicalmetadata||
+|premis||
 
 ### Segment
 
