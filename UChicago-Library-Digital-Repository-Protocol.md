@@ -24,10 +24,14 @@ A Structure is an organizational unit. Every structure should specify it's requi
 ### Material Suite
 |Required Category|Explanation of Contents|
 |---|---|
-|original||
-|presform||
-|technicalmetadata||
-|premis||
+|original|the LDR Item containing the original data|
+|presform|any number of LDR Items containing reformatted versions of the original LDR Item|
+|technicalmetadata|an LDR Item containing a representation of a technical metadata record|
+|premis|an LDR Item containing a representation of a PREMIS record|
+
+|Key|Value|
+|---|---|
+|identifier|an identifier unique in the domain of the containing segment|
 
 ### Segment
 
