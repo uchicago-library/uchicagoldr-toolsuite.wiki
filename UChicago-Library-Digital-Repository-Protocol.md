@@ -4,6 +4,10 @@ The University of Chicago Library Digital Repository Protocol is a protocol mean
 
 This protocol encompasses two intensely different but necessarily interconnected modes of thinking about digital archival material. These two modes of thinking are referred to as the "File Level" and the "Conceptual Level." The File Level is concerned with manipulating data as byte streams, agnostic of file contents, as representations of data. The Conceptual Level, conversely, is concerned primarily with manipulating data as intellectually meaningfully content, regardless the organization of the properties of the bytes.
 
+# "Environment"
+
+The term "Environment" is used several times in this document in order to express the idea of an abstract bounded domain which may be affected by a single set of environmental attributes, addressed in its entirety, and provide a space in which to store other protocol components.
+
 It is necessary to keep these two conceptions of the archival data entirely partitioned off from each other whenever possible in order to facilitate ease of both access and use for all parties who participate in the digital repository.
 
 # Protocol Objects
@@ -75,6 +79,6 @@ A Staging Structure is an organization of materials optimized for manipulating t
 
 |Key|Value|
 |---|---|
-|identifier|an identifier unique in the domain of the containing structure|
+|identifier|an identifier unique in the domain of the staging environment|
 
 #### Archiving
