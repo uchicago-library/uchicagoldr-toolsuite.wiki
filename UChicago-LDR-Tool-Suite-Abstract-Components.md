@@ -1,5 +1,3 @@
-The UChicago LDR Tool Suite is composed of several parts and organized according to several axioms in order to effectively provide an effective and extensible and usable implementation of the UChicago LDR Protocol.
-
 # File | Conceptual
 
 In accordance with idea of separating the idea of a "file" from a "digital object" posited in the UChicago LDR Protocol the UChicago LDR Tool Suite represents each component from each of these partitions as separate **entirely non-connected** objects. This respects the differences between these ideas and insulates development from issues that would arise from convoluting the two, even when functionalities are similar.
