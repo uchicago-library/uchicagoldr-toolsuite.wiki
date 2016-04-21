@@ -26,8 +26,7 @@ A Structure is an organizational unit. Every structure should specify it's requi
 All types of structures are enumerated below
 
 #### Material Suite
-A Material Suite is used to bind all of the materials pertaining to a single original file into a single structural unit
-
+A Material Suite is a collection of several LDRItems bound together and organized which represent a single "resource unit." Most often this is an original file and its associated metadata files an alternate copies. Material Suites provide access to their component parts via their category.
 **Categories**
 
 |Required Category|Explanation of Contents|
@@ -36,6 +35,7 @@ A Material Suite is used to bind all of the materials pertaining to a single ori
 |presform|any number of LDR Items containing reformatted versions of the original LDR Item|
 |technicalmetadata|an LDR Item containing a representation of a technical metadata record|
 |premis|an LDR Item containing a representation of a PREMIS record|
+
 **Keys**
 
 |Key|Value|
@@ -44,6 +44,21 @@ A Material Suite is used to bind all of the materials pertaining to a single ori
 
 #### Segment
 
+A Segment Structure is a portion of a larger structure. Segment Structures contain an identifier which is composed of an indicative plaintext string and a numerical identifier. These two pieces of information concatenated together (eg: cd1, dvd74) become the Segment Structure identifier. Segment Structures contain a list of material suites and provide access to them.
+
+**Categories**
+
+|Required Category|Explanation of Contents|
+|---|---|
+|materialsuites|the material suites contained in this segment|
+
+**Keys**
+
+|Key|Value|
+|---|---|
+|identifier|an identifier unique in the domain of the containing structure|
+
 #### Staging
+A
 
 #### Archiving
