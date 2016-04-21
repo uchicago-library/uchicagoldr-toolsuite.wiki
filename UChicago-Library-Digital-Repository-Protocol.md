@@ -21,7 +21,10 @@ A Library Digital Repository Item (LDR Item) is a byte stream representation of 
 
 A Structure is an organizational unit. Every structure should specify it's required component categories and provide access to the items held in each categories associated array.
 
+All types of structures are enumerated below
+
 ### Material Suite
+A Material Suite is used to bind all of the materials pertaining to a single original file into a single structural unit
 #### Categories
 |Required Category|Explanation of Contents|
 |---|---|
