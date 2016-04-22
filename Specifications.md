@@ -88,13 +88,13 @@ The layout of each Staging Directory is as follows:
             * ...
         * data/
             * _prefix1_/
-                    * <i>examplefile.txt</i>
-                    * <i>thistoo.jpg</i>
-                    * <i>thistoo.jpg.presform.tif</i>
-                    * <i>originating_dir</i>
-                        * <i>file_in_dir.docx</i>
-                        * <i>file_in_dir.docx.presform.txt</i>
-                        * <i>file_in_dir.docx.presform.pdf</i>
+                * <i>examplefile.txt</i>
+                * <i>thistoo.jpg</i>
+                * <i>thistoo.jpg.presform.tif</i>
+                * <i>originating_dir</i>/
+                    * <i>file_in_dir.docx</i>
+                    * <i>file_in_dir.docx.presform.txt</i>
+                    * <i>file_in_dir.docx.presform.pdf</i>
             * _prefix2_/
                 * [...]
             * ...
