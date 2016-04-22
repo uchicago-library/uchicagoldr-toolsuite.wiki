@@ -2,7 +2,7 @@
 
 In accordance with idea of separating the idea of a "file" from a "digital object" posited in the UChicago LDR Protocol the UChicago LDR Tool Suite represents each component from each of these partitions as separate **entirely non-connected** objects. This respects the differences between these ideas and insulates development from issues that would arise from convoluting the two, even when functionalities are similar.
 
-In brief, the file level views archival holdings as collections of file like objects which can provide byte streams and are representative of a regular file sitting on disk, with a file size, a file hash, potentially an encoding, etc. The conceptual level views archival holdings as various arbitrary organizational units including description which are representative of some larger whole composed of file contents understood in some pre-determined way, whether as files on disk, pages in a book, images in an album, etc.
+In brief, the file level views archival holdings as collections of file like objects which can provide byte streams and are representative of a regular file sitting on disk, their size or hash can be computed, they potentially an encoding, etc. The conceptual level views archival holdings as various arbitrary organizational units including description which are representative of some larger whole composed of file contents understood in some pre-determined way, whether as files on disk, pages in a book, images in an album, etc.
 
 # File Level
 
